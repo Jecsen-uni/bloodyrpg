@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">BloodyRPG icon</title>
+  <desc id="desc">A crimson shield with a gold sword for BloodyRPG.</desc>
+  <defs>
+    <linearGradient id="shield" x1="20" y1="12" x2="104" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ef6d73"/>
+      <stop offset=".48" stop-color="#a82839"/>
+      <stop offset="1" stop-color="#561327"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="64" y1="14" x2="64" y2="104" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff4c8"/>
+      <stop offset=".42" stop-color="#f6c65c"/>
+      <stop offset="1" stop-color="#b46e20"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-30%" width="180%" height="170%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <path d="M64 8 108 25v35c0 27-17 49-44 61C37 109 20 87 20 60V25L64 8Z" fill="#0b1524"/>
+  <path d="M64 13 103 29v31c0 24-15 44-39 55-24-11-39-31-39-55V29l39-16Z" fill="url(#shield)" stroke="#ffdb78" stroke-width="3"/>
+  <path d="M32 37 64 23l32 14v5L64 30 32 42v-5Z" fill="#ffdf88" opacity=".6"/>
+  <path d="M64 25 75 63 64 103 53 63 64 25Z" fill="url(#blade)" filter="url(#glow)"/>
+  <path d="m53 62 11 7 11-7-5 12H58l-5-12Z" fill="#fff1ba"/>
+  <path d="M43 76h42l-7 8H50l-7-8Z" fill="#f6c65c"/>
+  <path d="M57 84h14l5 17-12 9-12-9 5-17Z" fill="#7c2733" stroke="#ffc94d" stroke-width="2"/>
+  <circle cx="64" cy="92" r="3.5" fill="#fff3c4"/>
+</svg>
